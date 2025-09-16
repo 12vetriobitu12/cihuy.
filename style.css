@@ -1,0 +1,199 @@
+/* style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    text-align: center;
+}
+.header {
+    background-color: #800000;
+    color: white;
+    padding: 10px 0;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.header a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.header a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.content {
+    margin-top: 20px;
+    width: 80%;
+    text-align: left;
+}
+.content h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.content hr {
+    border: 1px solid #333;
+    margin: 10px 0;
+}
+.info-box {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+.info-box h3 {
+    margin-top: 0;
+    color: #800000;
+}
+.info-box p {
+    margin-bottom: 0;
+}
+.tata-tertib {
+    margin-top: 20px;
+}
+.tata-tertib h3 {
+    color: #800000;
+}
+.tata-tertib ol {
+    padding-left: 20px;
+}
+.menu-icon {
+    display: inline-block;
+    font-size: 24px;
+    cursor: pointer;
+}
+.header span.menu-icon {
+    order: 1;
+}
+/* Bagian ini tidak lagi diperlukan karena header div sudah dihapus di HTML sebelumnya */
+/* .header div {
+    order: 2;
+    display: flex;
+    justify-content: space-around;
+    width: 70%;
+}
+.header div a {
+    flex: 1;
+    text-align: center;
+} */
+.book-icon {
+    font-size: 24px;
+    color: white;
+}
+
+/* Style untuk tombol Login Admin */
+.header .admin-login {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.header .admin-login:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Style untuk Modal Login */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+.modal-content {
+    position: relative;
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 300px; /* Could be more or less, depending on screen size */
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+    animation-name: animatetop;
+    animation-duration: 0.4s
+}
+
+/* Add Animation */
+@keyframes animatetop {
+    from {top: -300px; opacity: 0}
+    to {top: 15%; opacity: 1}
+}
+
+/* The Close Button */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Style untuk judul modal */
+.modal-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Style untuk input group */
+.input-group {
+    margin-bottom: 15px;
+}
+
+/* Style untuk label */
+.input-group label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* Style untuk input */
+.input-group input[type="text"],
+.input-group input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Style untuk tombol login */
+.login-button {
+    background-color: #800000;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.login-button:hover {
+    background-color: #600000;
+}
